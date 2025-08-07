@@ -1,0 +1,78 @@
+/* style.css */
+@import url('https://cdn.tailwindcss.com');
+
+/* Custom Styling */
+body {
+  background: linear-gradient(to right, #f472b6, #fbbf24, #14b8a6); /* Gradient warna cerah */
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 24rem; /* Ukuran kontainer */
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2937; /* Gray-800 */
+  margin-bottom: 1.5rem;
+}
+
+#timer {
+  font-size: 3.5rem;
+  font-family: 'Courier New', monospace;
+  color: #14b8a6; /* Teal-600 */
+  margin-bottom: 1.5rem;
+}
+
+input[type="number"] {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid #d1d5db; /* Gray-300 */
+  width: 80px;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#start {
+  background-color: #ec4899; /* Pink-500 */
+  color: white;
+}
+
+#start:hover {
+  background-color: #db2777; /* Pink-600 */
+}
+
+#stop {
+  background-color: #ef4444; /* Red-500 */
+  color: white;
+}
+
+#stop:hover {
+  background-color: #dc2626; /* Red-600 */
+}
+
+#reset {
+  background-color: #fbbf24; /* Yellow-500 */
+  color: white;
+}
+
+#reset:hover {
+  background-color: #eab308; /* Yellow-600 */
+}
